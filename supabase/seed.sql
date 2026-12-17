@@ -1,0 +1,2 @@
+-- Database seed script for local development.
+-- Add non-sensitive seed statements once domain tables are created.
