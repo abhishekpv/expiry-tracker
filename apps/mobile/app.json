@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "Expiry Tracker",
-    "slug": "expiry-tracker",
+    "name": "NexDue",
+    "slug": "nexdue",
     "version": "0.1.0",
     "orientation": "portrait",
-    "scheme": "expiry-tracker",
+    "scheme": "nexdue",
     "userInterfaceStyle": "light",
     "icon": "./assets/icon.png",
     "splash": {
@@ -13,7 +13,7 @@
       "backgroundColor": "#f8fafc"
     },
     "android": {
-      "package": "com.expirytracker.app",
+      "package": "com.nexdue.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#f8fafc"
@@ -46,6 +46,17 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "e47f1a9e-db2f-4661-8404-f31b7b226827"
+      }
+    },
+    "owner": "abhishekpv"
   }
 }

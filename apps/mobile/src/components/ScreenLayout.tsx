@@ -1,6 +1,9 @@
+import { cssInterop } from 'nativewind';
 import type { ReactNode } from 'react';
 import { ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+
+cssInterop(SafeAreaView, { className: 'style' });
 
 interface ScreenLayoutProps {
   title: string;
@@ -10,7 +13,11 @@ interface ScreenLayoutProps {
 
 export function ScreenLayout({ title, subtitle, children }: ScreenLayoutProps) {
   return (
-    <SafeAreaView className="flex-1 bg-slate-50" edges={['top', 'bottom']}>
+    <SafeAreaView
+      className="flex-1 bg-slate-50"
+      style={{ flex: 1 }}
+      edges={['top', 'bottom']}
+    >
       <ScrollView
         className="flex-1"
         contentContainerClassName="px-5 py-6 gap-5"
